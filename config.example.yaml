@@ -1,0 +1,42 @@
+# Skills Manager Configuration Example
+
+# Server configuration
+server:
+  host: "0.0.0.0"
+  port: 8765
+  mode: "debug"  # debug, release, test
+
+# API authentication configuration
+api:
+  # Set a strong secret and pass it via X-API-Key header
+  # Leave empty to disable API key auth (development only)
+  key: ""
+
+# Database configuration
+database:
+  path: "./skills.db"  # SQLite database file path
+
+# Skills directory configuration
+# These directories will be scanned for skills
+skills:
+  directories:
+    - "/app/skills"
+    # Add your custom skills directories here:
+    # - "/app/other-skills"
+
+# CORS configuration
+# Configure which origins are allowed to access the API
+cors:
+  allowed_origins:
+    - "http://localhost:8765"
+    - "http://127.0.0.1:8765"
+    # Add CORS origins for production:
+    # - "https://yourdomain.com"
+    # - "https://www.yourdomain.com"
+    # NOTE: Using "*" allows all origins (not recommended for production)
+
+# Logging configuration
+logging:
+  level: "info"  # debug, info, warn, error
+  format: "json"  # json, text
+  output: "stdout"  # stdout, stderr, or file path

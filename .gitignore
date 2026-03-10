@@ -1,0 +1,96 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+skills-manager
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+coverage.txt
+coverage.html
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+skills.db
+data/skills.db
+
+# Configuration files (keep examples)
+config.yaml
+config.yaml.backup
+*.env
+!.env.example
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build directories
+build/
+dist/
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Docker volumes
+docker-volumes/
+
+# SQLite database
+*.sqlite
+*.sqlite3
+
+# Code quality reports
+CODE_REVIEW_*.md
+CODE_FIXES_*.md
+!CODE_REVIEW_CODING.md
+CODE_REVIEW_*.md
+CODE_FIXES_*.md
+
+# Keep important docs
+!README.md
+!CHANGELOG.md
+!DEPLOYMENT.md
+!MONITORING.md
+!DOCS_ANALYSIS.md
+!IMPLEMENTATION_SUMMARY.md
+!docs/
+
+# Test data
+test_data/
+data/test_*
+
+# Documentation builds
+docs/_build/
+docs/site/
+
+# Coverage outputs
+coverage/
+*.coverprofile
